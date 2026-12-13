@@ -5,10 +5,9 @@ Sitio web estático desplegado de forma automática en Alwaysdata mediante Git y
 ## URL pública
 - https://amarcas.alwaysdata.net/web/
 
-## Clonar el repositorio
-```bash
-git clone alwaysdata:repos/web.git
-```
+## Clonar la web
+Registra tu clave pública en GitHub y usa
+`git clone git@github.com:Legend040806/web.git`.
 
 ## Publicar cambios
 Cada `git push` sobre la rama `main` actualiza automáticamente el contenido de `~/www/web` en el servidor.

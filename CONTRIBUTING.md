@@ -15,3 +15,8 @@ git config user.email "tu.correo@ejemplo.com"
 - `feat:` para nuevas funcionalidades o secciones.
 - `fix:` para correcciones de errores.
 - `docs:` para documentación del proyecto.
+
+## Pull requests
+Envía tu rama con `git push -u origin rama`,
+abre una pull request en GitHub y pide una
+revisión. Se fusiona cuando está aprobada.
