@@ -6,7 +6,7 @@ Sitio web estático desplegado de forma automática en Alwaysdata mediante Git y
 - https://amarcas.alwaysdata.net/web/
 
 ## Clonar la web
-Registra tu clave pública en GitHub y usa
+Registra tu clave pública en GitHub (`Settings` > `SSH and GPG keys` > `New SSH key`) y usa
 `git clone git@github.com:Legend040806/web.git`.
 
 ## Publicar cambios
